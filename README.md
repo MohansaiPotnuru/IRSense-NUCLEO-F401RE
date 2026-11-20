@@ -9,6 +9,11 @@ blocks the beam and the gap between them to the microsecond, tracks
 throughput, raises jam, rate and intrusion alarms, and has a serial
 command shell with settings saved in flash.
 
+<p align="center">
+  <a href="docs/img/irsense-poster.jpg"><img src="docs/img/irsense-poster.jpg" alt="IRSense project poster: architecture layers, µs timing waveform, modes and alarms, test and CLI stats" width="420"></a>
+  <br><sub>Project poster (hero image generated with Adobe Firefly). Click for full size.</sub>
+</p>
+
 Board: **NUCLEO-F401RE** (STM32F401RET6, Cortex-M4F, 84 MHz). Generated with
 STM32CubeMX and buildable in **STM32CubeIDE** or from the command line with
 `make`.
